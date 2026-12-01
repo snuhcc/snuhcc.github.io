@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-01T08:32:08.556Z",
+  "updatedAt": "2026-12-01T18:25:49.756Z",
   "subjectAreas": [
     {
       "name": "Human–computer interaction",
-      "count": 44
+      "count": 46
     },
     {
       "name": "Artificial intelligence",
-      "count": 38
+      "count": 39
     },
     {
       "name": "World Wide Web",
@@ -27,11 +27,11 @@
     },
     {
       "name": "Internet privacy",
-      "count": 15
+      "count": 14
     },
     {
       "name": "Knowledge management",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Machine learning",
@@ -62,6 +62,14 @@
       "count": 5
     },
     {
+      "name": "Computer security",
+      "count": 4
+    },
+    {
+      "name": "Cognitive psychology",
+      "count": 4
+    },
+    {
       "name": "Mathematics education",
       "count": 4
     },
@@ -70,16 +78,8 @@
       "count": 4
     },
     {
-      "name": "Cognitive psychology",
-      "count": 3
-    },
-    {
-      "name": "Public relations",
-      "count": 3
-    },
-    {
-      "name": "Computer security",
-      "count": 3
+      "name": "Aesthetics",
+      "count": 2
     }
   ],
   "keywords": [
@@ -89,7 +89,7 @@
     },
     {
       "name": "Social media",
-      "count": 12
+      "count": 11
     },
     {
       "name": "User interface",
@@ -101,7 +101,7 @@
     },
     {
       "name": "Artificial neural network",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Graph",
@@ -116,7 +116,7 @@
       "count": 5
     },
     {
-      "name": "Health care",
+      "name": "Cognition",
       "count": 4
     },
     {
@@ -132,20 +132,16 @@
       "count": 4
     },
     {
-      "name": "Recommender system",
-      "count": 4
-    },
-    {
-      "name": "Deep learning",
-      "count": 4
-    },
-    {
       "name": "Usability",
       "count": 4
     },
     {
       "name": "Credibility",
       "count": 4
+    },
+    {
+      "name": "Health care",
+      "count": 3
     },
     {
       "name": "Situated",
@@ -160,19 +156,11 @@
       "count": 3
     },
     {
-      "name": "Cognition",
-      "count": 3
-    },
-    {
       "name": "Active listening",
       "count": 3
     },
     {
       "name": "Cancer",
-      "count": 3
-    },
-    {
-      "name": "Empirical research",
       "count": 3
     },
     {
@@ -188,15 +176,19 @@
       "count": 3
     },
     {
+      "name": "Recommender system",
+      "count": 3
+    },
+    {
+      "name": "Deep learning",
+      "count": 3
+    },
+    {
       "name": "Ontology",
       "count": 3
     },
     {
       "name": "Information visualization",
-      "count": 3
-    },
-    {
-      "name": "Crowdsourcing",
       "count": 3
     },
     {
@@ -221,6 +213,14 @@
     },
     {
       "name": "Encyclopedia",
+      "count": 3
+    },
+    {
+      "name": "Metadata",
+      "count": 3
+    },
+    {
+      "name": "Annotation",
       "count": 3
     }
   ]

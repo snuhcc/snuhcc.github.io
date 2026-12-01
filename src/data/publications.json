@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-11-01T08:32:08.551Z",
+  "updatedAt": "2026-12-01T18:25:49.754Z",
   "publications": [
+    {
+      "id": "https://openalex.org/W7236283399",
+      "title": "Bad Apples in the Kitchen: How LLM Teams Detect, Correct, and Calibrate Against Their Misaligned Members",
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "허동석",
+        "Junghwan Kim",
+        "Bongwon Suh"
+      ],
+      "doi": "https://doi.org/10.48550/arxiv.2611.22342",
+      "url": "https://doi.org/10.48550/arxiv.2611.22342",
+      "openAccess": true,
+      "type": "text"
+    },
+    {
+      "id": "https://openalex.org/W7239383194",
+      "title": "Co-Overcooked: Cognitive Constraints on Partner Modeling in HumanI Team Composition",
+      "year": 2026,
+      "venue": "Underline Science Inc.",
+      "authors": [
+        "Cognitive Science Society 2026",
+        "허동석",
+        "Kyusik Kim",
+        "Junghwan Kim",
+        "Jung Lee",
+        "Bongwon Suh"
+      ],
+      "doi": "https://doi.org/10.48448/fh88-8481",
+      "url": "https://doi.org/10.48448/fh88-8481",
+      "openAccess": true,
+      "type": "Audiovisual"
+    },
     {
       "id": "https://openalex.org/W7151806853",
       "title": "Effects of a Personalized Retrieval-Augmented Generation Chatbot on Information Needs in Patients With Chronic Kidney Disease: Mixed Methods Randomized Controlled Trial",
