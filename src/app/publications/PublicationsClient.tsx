@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { type FocusEvent, useEffect, useState } from "react";
 import { type Publication, publications } from "@/lib/publications";
+import TeaserVideo from "./TeaserVideo";
 
 function venueLabel(venue: string | null, year: number, type: string): string | null {
   const yy = String(year).slice(2);
@@ -28,6 +29,10 @@ function venueLabel(venue: string | null, year: number, type: string): string | 
   if (/ACM on Human.Computer Interaction/i.test(v)) return `PACMHCI '${yy}  ·  Full Paper`;
   if (/CSCW|Computer-Supported Cooperative/i.test(v))
     return isComp ? `CSCW '${yy}  ·  Companion` : `CSCW '${yy}  ·  Full Paper`;
+
+  // EMNLP (main conference or co-located workshop)
+  if (/\bEMNLP\b|Empirical Methods in Natural Language Processing/i.test(v))
+    return /workshop/i.test(v) ? `EMNLP '${yy}  ·  Workshop` : `EMNLP '${yy}  ·  Full Paper`;
 
   // ACL
   if (/^Findings of the Association for Computational Linguistics: ACL /i.test(v))
@@ -128,7 +133,46 @@ function venueLine(pub: Publication): string | null {
   return label ? `${label}, ${pub.year}` : null;
 }
 
+/**
+ * Whether the card's teaser clip should play: while hovered or keyboard-focused,
+ * and on touch screens (no hover) while the card crosses the middle of the
+ * viewport. Scroll-triggered playback is skipped for reduced-motion users.
+ */
+function useTeaserActive(enabled: boolean) {
+  const [el, setEl] = useState<HTMLElement | null>(null);
+  const [hovered, setHovered] = useState(false);
+  const [inView, setInView] = useState(false);
+
+  useEffect(() => {
+    if (!enabled || !el) return;
+    const noHover = window.matchMedia("(hover: none)").matches;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!noHover || reduceMotion) return;
+    const obs = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), {
+      rootMargin: "-40% 0px -40% 0px",
+    });
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [enabled, el]);
+
+  const handlers = enabled
+    ? {
+        onMouseEnter: () => setHovered(true),
+        onMouseLeave: () => setHovered(false),
+        onFocus: () => setHovered(true),
+        onBlur: (e: FocusEvent<HTMLElement>) => {
+          if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setHovered(false);
+        },
+      }
+    : {};
+
+  return { ref: setEl, active: hovered || inView, handlers };
+}
+
 function PubCard({ pub }: { pub: Publication }) {
+  const { ref: cardRef, active: teaserActive, handlers: teaserHandlers } = useTeaserActive(
+    Boolean(pub.teaserVideo)
+  );
   const publicationYear = String(pub.year);
   const venue = venueLabel(pub.venue, pub.year, pub.type);
   const link = pub.projectPage ?? pub.doi ?? (pub.url || undefined);
@@ -140,7 +184,11 @@ function PubCard({ pub }: { pub: Publication }) {
   };
 
   return (
-    <article className="group grid grid-cols-1 sm:grid-cols-[220px_minmax(0,1fr)] gap-4 sm:gap-8 py-5">
+    <article
+      ref={cardRef}
+      {...teaserHandlers}
+      className="group grid grid-cols-1 sm:grid-cols-[220px_minmax(0,1fr)] gap-4 sm:gap-8 py-5"
+    >
       <a
         href={link}
         target="_blank"
@@ -150,24 +198,33 @@ function PubCard({ pub }: { pub: Publication }) {
         data-analytics-label={pub.title}
         {...analytics}
       >
-        <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-slate-300 bg-white">
-          {pub.teaserImage ? (
-            <Image
-              src={pub.teaserImage}
-              alt={pub.teaserAlt ?? `${pub.title} teaser image`}
-              fill
-              sizes="(min-width: 640px) 220px, 100vw"
-              className="object-contain p-1.5"
-            />
-          ) : (
-            <div
-              className="flex h-full w-full items-center justify-center text-xs tracking-[0.2em] uppercase text-slate-400"
-              style={{ fontFamily: "var(--font-mono)" }}
-            >
-              Coming soon
-            </div>
-          )}
-        </div>
+        {pub.teaserVideo ? (
+          <TeaserVideo
+            src={pub.teaserVideo}
+            poster={pub.teaserPoster ?? pub.teaserImage ?? null}
+            alt={pub.teaserAlt ?? `${pub.title} teaser video`}
+            active={teaserActive}
+          />
+        ) : (
+          <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-slate-300 bg-white">
+            {pub.teaserImage ? (
+              <Image
+                src={pub.teaserImage}
+                alt={pub.teaserAlt ?? `${pub.title} teaser image`}
+                fill
+                sizes="(min-width: 640px) 220px, 100vw"
+                className="object-contain p-1.5"
+              />
+            ) : (
+              <div
+                className="flex h-full w-full items-center justify-center text-xs tracking-[0.2em] uppercase text-slate-400"
+                style={{ fontFamily: "var(--font-mono)" }}
+              >
+                Coming soon
+              </div>
+            )}
+          </div>
+        )}
       </a>
       <div className="min-w-0">
         <a

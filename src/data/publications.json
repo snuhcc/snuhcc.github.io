@@ -7,32 +7,17 @@
       "year": 2026,
       "venue": "arXiv",
       "authors": [
-        "허동석",
+        "Dongseok Heo",
         "Junghwan Kim",
         "Bongwon Suh"
       ],
       "doi": "https://doi.org/10.48550/arxiv.2611.22342",
       "url": "https://doi.org/10.48550/arxiv.2611.22342",
       "openAccess": true,
-      "type": "text"
-    },
-    {
-      "id": "https://openalex.org/W7239383194",
-      "title": "Co-Overcooked: Cognitive Constraints on Partner Modeling in HumanI Team Composition",
-      "year": 2026,
-      "venue": "Underline Science Inc.",
-      "authors": [
-        "Cognitive Science Society 2026",
-        "허동석",
-        "Kyusik Kim",
-        "Junghwan Kim",
-        "Jung Lee",
-        "Bongwon Suh"
-      ],
-      "doi": "https://doi.org/10.48448/fh88-8481",
-      "url": "https://doi.org/10.48448/fh88-8481",
-      "openAccess": true,
-      "type": "Audiovisual"
+      "type": "preprint",
+      "projectPage": "https://jhbale11.github.io/publications/bad-apples/",
+      "teaserVideo": "/videos/publications/2026-bad-apples-in-the-kitchen.mp4",
+      "teaserPoster": "/images/publications/2026-bad-apples-in-the-kitchen-poster.webp"
     },
     {
       "id": "https://openalex.org/W7151806853",
@@ -83,20 +68,6 @@
       "type": "proceedings-article"
     },
     {
-      "id": "https://openalex.org/W7224642920",
-      "title": "Team hccl-jy at SHROOM-Visions: Confidence Signals from an Unmodified VLM Verifier",
-      "year": 2026,
-      "venue": "The Proceedings of the Third Workshop on Uncertainty-Aware NLP",
-      "authors": [
-        "Junyoung Jeon",
-        "Bongwon Suh"
-      ],
-      "doi": "https://doi.org/10.18653/2026.uncertainlp-main.60",
-      "url": "https://doi.org/10.18653/2026.uncertainlp-main.60",
-      "openAccess": true,
-      "type": "proceedings-article"
-    },
-    {
       "id": "https://openalex.org/W7213542443",
       "title": "From selfies to synthetic faces: selective aesthetic compression in East Asian beauty representation",
       "year": 2026,
@@ -136,54 +107,9 @@
       ],
       "teaserImage": "/images/publications/2026-casesense-mapping-the-legal-case-landscape-with.webp",
       "teaserAlt": "CaseSense interface: exploration panel with natural-language search and axis weighting, a tri-axial graph view of legal cases, and a case info panel with structured extractions",
-      "projectPage": "https://jhbale11.github.io/publications/casesense/"
-    },
-    {
-      "id": "manual:2026-debsim",
-      "title": "DEBSIM: Productive Friction for Learning Transfer in LLM-Based Argumentation Tutoring",
-      "year": 2026,
-      "venue": "Proceedings of the ACM International Conference on Interactive Surfaces and Spaces",
-      "authors": [
-        "Junghwan Kim",
-        "Kieun Park",
-        "Hyungwoo Song",
-        "Bongwon Suh"
-      ],
-      "doi": null,
-      "url": "",
-      "openAccess": false,
-      "type": "proceedings-article",
-      "areas": [
-        "human-ai"
-      ],
-      "award": "Best Full Paper Award",
-      "teaserImage": "/images/publications/2026-debsim-productive-friction-for-learning-transfer-in.webp",
-      "teaserAlt": "DEBSIM interface with three friction points: editable Toulmin claim cards, keyword selection and evidence search, an auto-generated speech outline, and a counterargument simulation chat",
-      "projectPage": "https://jhbale11.github.io/publications/debsim/"
-    },
-    {
-      "id": "manual:2026-co-overcooked",
-      "title": "Co-Overcooked: Cognitive Constraints on Partner Modeling in Human-AI Team Composition",
-      "year": 2026,
-      "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society",
-      "authors": [
-        "Junghwan Kim",
-        "Dongseok Heo",
-        "Kyusik Kim",
-        "Jung Lee",
-        "Bongwon Suh"
-      ],
-      "doi": null,
-      "url": "https://escholarship.org/uc/item/39n1g8g6",
-      "openAccess": true,
-      "type": "proceedings-article",
-      "areas": [
-        "human-ai"
-      ],
-      "award": "Student Travel Award",
-      "teaserImage": "/images/publications/2026-co-overcooked-cognitive-constraints-on-partner-modeling.webp",
-      "teaserAlt": "Co-Overcooked task environment: sequential soup preparation workflow, pre-game planning chat, and the main game grid where four players coordinate in real time",
-      "projectPage": "https://jhbale11.github.io/publications/co-overcooked/"
+      "projectPage": "https://jhbale11.github.io/publications/casesense/",
+      "teaserVideo": "/videos/publications/2026-casesense.mp4",
+      "teaserPoster": "/images/publications/2026-casesense-poster.webp"
     },
     {
       "id": "manual:2026-tonecanvas",
@@ -204,7 +130,23 @@
       ],
       "teaserImage": "/images/publications/2026-tonecanvas-visually-painting-character-tone-and-terms.webp",
       "teaserAlt": "ToneCanvas manuscript editor with watercolor tone overlays, a tone palette with sliders and live preview, and character layers with reusable tone chips",
-      "projectPage": "https://jhbale11.github.io/publications/tonecanvas/"
+      "projectPage": "https://jhbale11.github.io/publications/tonecanvas/",
+      "teaserVideo": "/videos/publications/2026-tonecanvas.mp4",
+      "teaserPoster": "/images/publications/2026-tonecanvas-poster.webp"
+    },
+    {
+      "id": "https://openalex.org/W7224642920",
+      "title": "SHROOM-Visions: Confidence Signals from an Unmodified VLM Verifier",
+      "year": 2026,
+      "venue": "Proceedings of the Third Workshop on Uncertainty-Aware NLP (EMNLP 2026 Workshop)",
+      "authors": [
+        "Junyoung Jeon",
+        "Bongwon Suh"
+      ],
+      "doi": "https://doi.org/10.18653/2026.uncertainlp-main.60",
+      "url": "https://doi.org/10.18653/2026.uncertainlp-main.60",
+      "openAccess": true,
+      "type": "proceedings-article"
     },
     {
       "id": "manual:2026-between-the-clinic-and-the-kitchen",
@@ -231,6 +173,57 @@
       "projectPage": "https://jhbale11.github.io/publications/clinic-and-kitchen/"
     },
     {
+      "id": "manual:2026-co-overcooked",
+      "title": "Co-Overcooked: Cognitive Constraints on Partner Modeling in Human-AI Team Composition",
+      "year": 2026,
+      "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+      "authors": [
+        "Junghwan Kim",
+        "Dongseok Heo",
+        "Kyusik Kim",
+        "Jung Lee",
+        "Bongwon Suh"
+      ],
+      "doi": null,
+      "url": "https://escholarship.org/uc/item/39n1g8g6",
+      "openAccess": true,
+      "type": "proceedings-article",
+      "areas": [
+        "human-ai"
+      ],
+      "award": "Student Travel Award",
+      "teaserImage": "/images/publications/2026-co-overcooked-cognitive-constraints-on-partner-modeling.webp",
+      "teaserAlt": "Co-Overcooked task environment: sequential soup preparation workflow, pre-game planning chat, and the main game grid where four players coordinate in real time",
+      "projectPage": "https://jhbale11.github.io/publications/co-overcooked/",
+      "teaserVideo": "/videos/publications/2026-co-overcooked.mp4",
+      "teaserPoster": "/images/publications/2026-co-overcooked-poster.webp"
+    },
+    {
+      "id": "manual:2026-debsim",
+      "title": "DEBSIM: Productive Friction for Learning Transfer in LLM-Based Argumentation Tutoring",
+      "year": 2026,
+      "venue": "Proceedings of the ACM International Conference on Interactive Surfaces and Spaces",
+      "authors": [
+        "Junghwan Kim",
+        "Kieun Park",
+        "Hyungwoo Song",
+        "Bongwon Suh"
+      ],
+      "doi": null,
+      "url": "",
+      "openAccess": false,
+      "type": "proceedings-article",
+      "areas": [
+        "human-ai"
+      ],
+      "award": "Best Full Paper Award",
+      "teaserImage": "/images/publications/2026-debsim-productive-friction-for-learning-transfer-in.webp",
+      "teaserAlt": "DEBSIM interface with three friction points: editable Toulmin claim cards, keyword selection and evidence search, an auto-generated speech outline, and a counterargument simulation chat",
+      "projectPage": "https://jhbale11.github.io/publications/debsim/",
+      "teaserVideo": "/videos/publications/2026-debsim.mp4",
+      "teaserPoster": "/images/publications/2026-debsim-poster.webp"
+    },
+    {
       "id": "https://openalex.org/W7168393682",
       "title": "Mine over Yours: How Authorship Biases Evaluation in Generative Information Retrieval",
       "year": 2026,
@@ -248,6 +241,24 @@
       "openAccess": true,
       "type": "proceedings-article",
       "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809948"
+    },
+    {
+      "id": "https://openalex.org/W7167931870",
+      "title": "Who Is Shopping With You? How Persona Design Shapes Cognitive and Social Engagement in AI Shopping Agents",
+      "year": 2026,
+      "venue": "Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "authors": [
+        "Hyungwoo Song",
+        "Kyusik Kim",
+        "Hyeonseok Jeon",
+        "Minjeong Shin",
+        "Bongwon Suh"
+      ],
+      "doi": "https://doi.org/10.1145/3805712.3809984",
+      "url": "https://doi.org/10.1145/3805712.3809984",
+      "openAccess": true,
+      "type": "proceedings-article",
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809984"
     },
     {
       "id": "https://openalex.org/W7166801226",
@@ -291,45 +302,6 @@
       "teaserAlt": "Four radar charts comparing Gemini 2.5 Flash evaluations across Korean, White, and Black visual personas for occupational and interpersonal tasks"
     },
     {
-      "id": "https://openalex.org/W7140138463",
-      "title": "ECG trained artificial intelligence for the detection of patients with inducible myocardial ischemia",
-      "year": 2026,
-      "venue": "European Heart Journal - Digital Health",
-      "authors": [
-        "Jaehyun Lim",
-        "Gibeom Park",
-        "Hak Seung Lee",
-        "Joon-Myoung Kwon",
-        "Heesun Lee",
-        "Bongwon Suh",
-        "Hyun-Jae Kang",
-        "Yong-Jin Kim",
-        "Bon-Kwon Koo",
-        "H. L. Kim"
-      ],
-      "doi": "https://doi.org/10.1093/ehjdh/ztag050",
-      "url": "https://doi.org/10.1093/ehjdh/ztag050",
-      "openAccess": true,
-      "type": "journal-article"
-    },
-    {
-      "id": "https://openalex.org/W7133355075",
-      "title": "In-Situ Adaptive Interfaces for Online Browsing: Design Dimensions for Intent-Responsive Automation and User Control",
-      "year": 2026,
-      "venue": "Proceedings of the 31st International Conference on Intelligent User Interfaces",
-      "authors": [
-        "Eunhye Kim",
-        "Sadat Shams Chowdhury",
-        "Hyungwoo Song",
-        "Bongwon Suh"
-      ],
-      "doi": "https://doi.org/10.1145/3742413.3789092",
-      "url": "https://doi.org/10.1145/3742413.3789092",
-      "openAccess": true,
-      "type": "proceedings-article",
-      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3742413.3789092"
-    },
-    {
       "id": "https://openalex.org/W7166882901",
       "title": "Whose Voice, Whose Avatar? Gender Matching Bias in Multimodal AI Teammates",
       "year": 2026,
@@ -370,22 +342,43 @@
       "teaserAlt": "Teaser figure from \"Feeling Right vs. Being Right: How AI Sycophancy Affects Value-Laden Deliberation\""
     },
     {
-      "id": "https://openalex.org/W7167931870",
-      "title": "Who Is Shopping With You? How Persona Design Shapes Cognitive and Social Engagement in AI Shopping Agents",
+      "id": "https://openalex.org/W7140138463",
+      "title": "ECG trained artificial intelligence for the detection of patients with inducible myocardial ischemia",
       "year": 2026,
-      "venue": "Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "venue": "European Heart Journal - Digital Health",
       "authors": [
+        "Jaehyun Lim",
+        "Gibeom Park",
+        "Hak Seung Lee",
+        "Joon-Myoung Kwon",
+        "Heesun Lee",
+        "Bongwon Suh",
+        "Hyun-Jae Kang",
+        "Yong-Jin Kim",
+        "Bon-Kwon Koo",
+        "H. L. Kim"
+      ],
+      "doi": "https://doi.org/10.1093/ehjdh/ztag050",
+      "url": "https://doi.org/10.1093/ehjdh/ztag050",
+      "openAccess": true,
+      "type": "journal-article"
+    },
+    {
+      "id": "https://openalex.org/W7133355075",
+      "title": "In-Situ Adaptive Interfaces for Online Browsing: Design Dimensions for Intent-Responsive Automation and User Control",
+      "year": 2026,
+      "venue": "Proceedings of the 31st International Conference on Intelligent User Interfaces",
+      "authors": [
+        "Eunhye Kim",
+        "Sadat Shams Chowdhury",
         "Hyungwoo Song",
-        "Kyusik Kim",
-        "Hyeonseok Jeon",
-        "Minjeong Shin",
         "Bongwon Suh"
       ],
-      "doi": "https://doi.org/10.1145/3805712.3809984",
-      "url": "https://doi.org/10.1145/3805712.3809984",
+      "doi": "https://doi.org/10.1145/3742413.3789092",
+      "url": "https://doi.org/10.1145/3742413.3789092",
       "openAccess": true,
       "type": "proceedings-article",
-      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809984"
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3742413.3789092"
     },
     {
       "id": "https://openalex.org/W7166344745",
@@ -676,7 +669,9 @@
         "data-intelligence"
       ],
       "teaserImage": "/images/publications/2025-legisflow-enhancing-korean-legal-research-with-temporal.webp",
-      "teaserAlt": "Baseline keyword search, manual scrolling and tab switching compared with LegisFlow's natural-language search, amendment timeline visualization, and multi-statute LLM analysis"
+      "teaserAlt": "Baseline keyword search, manual scrolling and tab switching compared with LegisFlow's natural-language search, amendment timeline visualization, and multi-statute LLM analysis",
+      "teaserVideo": "/videos/publications/2025-legisflow.mp4",
+      "teaserPoster": "/images/publications/2025-legisflow-poster.webp"
     },
     {
       "id": "https://openalex.org/W4415082972",

@@ -1,9 +1,13 @@
 name: Sync Publications
 
+# 자동 동기화 중지 (2026-12): OpenAlex 동기화가 중복 논문을 추가하고
+# 손으로 고친 메타데이터와 어긋나는 항목을 만들어 월간 스케줄을 껐습니다.
+# 다시 켜려면 아래 schedule 블록의 주석을 해제하세요. 수동 실행은 Actions 탭에서
+# "Run workflow" 로만 가능합니다.
 on:
-  schedule:
-    - cron: "0 2 1 * *" # 매월 1일 오전 2시 (UTC)
-  workflow_dispatch: # 수동 실행도 가능
+  # schedule:
+  #   - cron: "0 2 1 * *" # 매월 1일 오전 2시 (UTC)
+  workflow_dispatch: # 수동 실행만 허용
 
 permissions:
   contents: write

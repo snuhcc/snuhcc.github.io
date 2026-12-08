@@ -11,6 +11,10 @@ export type Publication = {
   pdf?: string | null;
   teaserImage?: string | null;
   teaserAlt?: string | null;
+  /** Muted preview clip that plays while the card is hovered (or in view on touch screens). */
+  teaserVideo?: string | null;
+  /** Still shown before the clip plays; falls back to teaserImage. */
+  teaserPoster?: string | null;
   award?: string | null;
   projectPage?: string | null;
   url: string;
