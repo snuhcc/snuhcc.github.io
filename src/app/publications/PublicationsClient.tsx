@@ -133,6 +133,43 @@ function venueLine(pub: Publication): string | null {
   return label ? `${label}, ${pub.year}` : null;
 }
 
+// Short venue name for the teaser placeholder: "CHI '26 · Full Paper" → "CHI",
+// "JMIR · Journal Article" → "JMIR"; generic labels fall back to the kind.
+function placeholderVenue(pub: Publication): string {
+  const label = venueLabel(pub.venue, pub.year, pub.type) ?? "";
+  if (/arXiv/i.test(pub.venue ?? "")) return "arXiv";
+  if (/preprint/i.test(label)) return "Preprint";
+  const conf = label.match(/^(.+?) '\d{2}/);
+  if (conf) return conf[1];
+  if (/workshop/i.test(pub.venue ?? "")) return "Workshop";
+  const journal = label.match(/^(.+?)\s+·\s+/);
+  if (journal) return journal[1];
+  return label === "Conference Paper" ? "Conference" : label === "Journal Article" ? "Journal" : label || "Paper";
+}
+
+function TeaserPlaceholder({ pub }: { pub: Publication }) {
+  const name = placeholderVenue(pub);
+  return (
+    <div
+      className="flex h-full w-full flex-col items-center justify-center gap-1 bg-gradient-to-br from-slate-50 to-blue-50/70 px-3 text-center"
+      aria-hidden="true"
+    >
+      <span
+        className={`font-bold leading-tight ${name.length > 12 ? "text-base" : "text-2xl"}`}
+        style={{ fontFamily: "var(--font-sans)", color: LAB_BLUE }}
+      >
+        {name}
+      </span>
+      <span
+        className="text-xs tracking-[0.2em] text-slate-400"
+        style={{ fontFamily: "var(--font-mono)" }}
+      >
+        {pub.year}
+      </span>
+    </div>
+  );
+}
+
 /**
  * Whether the card's teaser clip should play: while hovered or keyboard-focused,
  * and on touch screens (no hover) while the card crosses the middle of the
@@ -216,12 +253,7 @@ function PubCard({ pub }: { pub: Publication }) {
                 className="object-contain p-1.5"
               />
             ) : (
-              <div
-                className="flex h-full w-full items-center justify-center text-xs tracking-[0.2em] uppercase text-slate-400"
-                style={{ fontFamily: "var(--font-mono)" }}
-              >
-                Coming soon
-              </div>
+              <TeaserPlaceholder pub={pub} />
             )}
           </div>
         )}

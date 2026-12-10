@@ -564,7 +564,7 @@
       "venue": "Cancer Research",
       "authors": [
         "Hyobin Lee",
-        "D. S. Heo",
+        "Dongseok Heo",
         "Sukhong Min",
         "Si Cho",
         "Soyoon Lee",
@@ -941,47 +941,6 @@
       "teaserAlt": "Teaser figure from \"Blinded by Context: Unveiling the Halo Effect of MLLM in AI Hiring\""
     },
     {
-      "id": "https://openalex.org/W4409175691",
-      "title": "Trends in cross-border shopping for dietary supplements in South Korea with a focus on major types of health functional foods",
-      "year": 2025,
-      "venue": "Nutrition Research and Practice",
-      "authors": [
-        "Youngmin Nam",
-        "Linxi Huang",
-        "Jong‐Youn Rha",
-        "Bongwon Suh",
-        "Jihyun Yoon"
-      ],
-      "doi": "https://doi.org/10.4162/nrp.2025.19.2.241",
-      "url": "https://doi.org/10.4162/nrp.2025.19.2.241",
-      "openAccess": true,
-      "type": "journal-article",
-      "areas": [
-        "healthcare"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4412608522",
-      "title": "Enhancing Exhibition Experience by Visualizing Visitor Emotion Using Digital Media Art and Artificial Intelligence",
-      "year": 2025,
-      "venue": "Springer series in design and innovation",
-      "authors": [
-        "Yoon Kyung Lee",
-        "Gee Won Shin",
-        "J.H. You",
-        "Bongwon Suh",
-        "Myung Hwan Yun",
-        "Sowon Hahn"
-      ],
-      "doi": "https://doi.org/10.1007/978-981-96-8904-0_33",
-      "url": "https://doi.org/10.1007/978-981-96-8904-0_33",
-      "openAccess": false,
-      "type": "book-chapter",
-      "areas": [
-        "social-media"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4412944487",
       "title": "DICE-BENCH: Evaluating the Tool-Use Capabilities of Large Language Models in Multi-Round, Multi-Party Dialogues",
       "year": 2025,
@@ -1228,44 +1187,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4387328753",
-      "title": "\"I Want to Reveal, but I Also Want to Hide\" Understanding the Conflict of Revealing and Hiding Needs in Virtual Study Rooms",
-      "year": 2023,
-      "venue": "Proceedings of the ACM on Human-Computer Interaction",
-      "authors": [
-        "Soobin Cho",
-        "Joongseek Lee",
-        "Bongwon Suh"
-      ],
-      "doi": "https://doi.org/10.1145/3610091",
-      "url": "https://doi.org/10.1145/3610091",
-      "openAccess": true,
-      "type": "journal-article",
-      "areas": [
-        "social-media"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4386879462",
-      "title": "의류제품 통관데이터 분석을 통한 해외직접구매 특성 연구",
-      "year": 2023,
-      "venue": "Journal of the Korean Society of Clothing and Textiles",
-      "authors": [
-        "우준 진",
-        "Jong‐Youn Rha",
-        "Yuri Lee",
-        "Bongwon Suh",
-        "Songmee Kim"
-      ],
-      "doi": "https://doi.org/10.5850/jksct.2023.47.4.646",
-      "url": "https://doi.org/10.5850/jksct.2023.47.4.646",
-      "openAccess": false,
-      "type": "journal-article",
-      "areas": [
-        "human-ai"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4362706905",
       "title": "The Eyes Have It!: Using Human-Selected Features for Predicting Athletes' Performance",
       "year": 2023,
@@ -1374,43 +1295,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4310862075",
-      "title": "KLSG : Korean-based Large-scale Co-Speech Gesture Dataset",
-      "year": 2022,
-      "venue": "Journal of Digital Contents Society",
-      "authors": [
-        "Daewon Hwang",
-        "Jungmin Chung",
-        "Bongwon Suh",
-        "Kyoungchin Seo"
-      ],
-      "doi": "https://doi.org/10.9728/dcs.2022.23.11.2269",
-      "url": "https://doi.org/10.9728/dcs.2022.23.11.2269",
-      "openAccess": true,
-      "type": "journal-article",
-      "areas": [
-        "accessibility"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4308374195",
-      "title": "“Hide Your Video, Show Your Action!” Investigating a New Video Conferencing Interface for Virtual Studying",
-      "year": 2022,
-      "venue": "Companion Publication of the 2022 Conference on Computer Supported Cooperative Work and Social Computing",
-      "authors": [
-        "Soobin Cho",
-        "Bongwon Suh",
-        "Joongseek Lee"
-      ],
-      "doi": "https://doi.org/10.1145/3500868.3559451",
-      "url": "https://doi.org/10.1145/3500868.3559451",
-      "openAccess": false,
-      "type": "proceedings-article",
-      "areas": [
-        "social-media"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4296604436",
       "title": "Countering Popularity Bias by Regularizing Score Differences",
       "year": 2022,
@@ -1484,27 +1368,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3196925381",
-      "title": "Applying the Persona of User's Family Member and the Doctor to the Conversational Agents for Healthcare",
-      "year": 2021,
-      "venue": "arXiv (Cornell University)",
-      "authors": [
-        "Youjin Hwang",
-        "Dong-Hoon Shin",
-        "Sion Baek",
-        "Bongwon Suh",
-        "Joonhwan Lee"
-      ],
-      "doi": "https://doi.org/10.48550/arxiv.2109.01729",
-      "url": "https://doi.org/10.48550/arxiv.2109.01729",
-      "openAccess": true,
-      "type": "text",
-      "areas": [
-        "human-ai",
-        "healthcare"
-      ]
-    },
-    {
       "id": "https://openalex.org/W3174098556",
       "title": "“I wrote as if I were telling a story to someone I knew.”: Designing Chatbot Interactions for Expressive Writing in Mental Health",
       "year": 2021,
@@ -1565,27 +1428,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3135201484",
-      "title": "Design Guidelines of a Computer-Based Intervention for Computer Vision Syndrome: Focus Group Study and Real-World Deployment",
-      "year": 2021,
-      "venue": "Journal of Medical Internet Research",
-      "authors": [
-        "Youjin Hwang",
-        "Dong-Hoon Shin",
-        "Jinsu Eun",
-        "Bongwon Suh",
-        "Joonhwan Lee"
-      ],
-      "doi": "https://doi.org/10.2196/22099",
-      "url": "https://doi.org/10.2196/22099",
-      "openAccess": true,
-      "type": "journal-article",
-      "areas": [
-        "healthcare",
-        "accessibility"
-      ]
-    },
-    {
       "id": "https://openalex.org/W3126000645",
       "title": "The weekday effect on postoperative mortality in elective abdominal surgery: An observational study using propensity score methods",
       "year": 2021,
@@ -1615,62 +1457,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3172778952",
-      "title": "Multi-level Co-authorship Network Analysis on Interdisciplinarity: A Case Study on the Complexity Science Community",
-      "year": 2021,
-      "venue": "Springer proceedings in complexity",
-      "authors": [
-        "Robin Wooyeong Na",
-        "Bongwon Suh"
-      ],
-      "doi": "https://doi.org/10.1007/978-3-030-67318-5_26",
-      "url": "https://doi.org/10.1007/978-3-030-67318-5_26",
-      "openAccess": false,
-      "type": "book-chapter",
-      "areas": [
-        "data-intelligence"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3095099377",
-      "title": "Not Too Much, Nor Too Less",
-      "year": 2020,
-      "venue": "Companion Publication of the 2020 Conference on Computer Supported Cooperative Work and Social Computing",
-      "authors": [
-        "Soobin Cho",
-        "Bongwon Suh",
-        "Joongseek Lee"
-      ],
-      "doi": "https://doi.org/10.1145/3406865.3418308",
-      "url": "https://doi.org/10.1145/3406865.3418308",
-      "openAccess": false,
-      "type": "proceedings-article",
-      "areas": [
-        "human-ai"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4240435753",
-      "title": "Design Guidelines of a Computer-Based Intervention for Computer Vision Syndrome: Focus Group Study and Real-World Deployment (Preprint)",
-      "year": 2020,
-      "venue": null,
-      "authors": [
-        "Youjin Hwang",
-        "Dong-Hoon Shin",
-        "Jinsu Eun",
-        "Bongwon Suh",
-        "Joonhwan Lee"
-      ],
-      "doi": "https://doi.org/10.2196/preprints.22099",
-      "url": "https://doi.org/10.2196/preprints.22099",
-      "openAccess": true,
-      "type": "posted-content",
-      "areas": [
-        "healthcare",
-        "accessibility"
-      ]
-    },
-    {
       "id": "https://openalex.org/W3040360103",
       "title": "Understanding How People Reason about Aesthetic Evaluations of Artificial Intelligence",
       "year": 2020,
@@ -1689,24 +1475,6 @@
       "url": "https://doi.org/10.1145/3357236.3395430",
       "openAccess": true,
       "type": "proceedings-article",
-      "areas": [
-        "human-ai"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3041314972",
-      "title": "Input Method Implementation Using a Real Smartphone Image Overlay in Virtual Reality",
-      "year": 2020,
-      "venue": "Journal of the HCI Society of Korea",
-      "authors": [
-        "Jongkyu Shin",
-        "Bongwon Suh",
-        "Kyogu Lee"
-      ],
-      "doi": "https://doi.org/10.17210/jhsk.2020.06.15.2.17",
-      "url": "https://doi.org/10.17210/jhsk.2020.06.15.2.17",
-      "openAccess": false,
-      "type": "journal-article",
       "areas": [
         "human-ai"
       ]
@@ -1866,21 +1634,6 @@
       "type": "proceedings-article"
     },
     {
-      "id": "https://openalex.org/W2936230331",
-      "title": "Is smartphone addiction different from Internet addiction? comparison of addiction-risk factors among adolescents",
-      "year": 2019,
-      "venue": "Behaviour and Information Technology",
-      "authors": [
-        "You Jin Jeong",
-        "Bongwon Suh",
-        "Gahgene Gweon"
-      ],
-      "doi": "https://doi.org/10.1080/0144929x.2019.1604805",
-      "url": "https://doi.org/10.1080/0144929x.2019.1604805",
-      "openAccess": false,
-      "type": "journal-article"
-    },
-    {
       "id": "https://openalex.org/W2914084521",
       "title": "Designing a Chatbot for a Brief Motivational Interview on Stress Management: Qualitative Case Study",
       "year": 2019,
@@ -2029,25 +1782,6 @@
       "url": "https://doi.org/10.1145/3170427.3188590",
       "openAccess": false,
       "type": "proceedings-article"
-    },
-    {
-      "id": "https://openalex.org/W2774556007",
-      "title": "Extended TAM Analysis of a Residential DR Pilot Program",
-      "year": 2017,
-      "venue": "Journal of the HCI Society of Korea",
-      "authors": [
-        "Euna Jung",
-        "Kyungeun Lee",
-        "Hwayoung Kim",
-        "Sora Jeong",
-        "Hyoseop Lee",
-        "Bongwon Suh",
-        "Wonjong Rhee"
-      ],
-      "doi": "https://doi.org/10.17210/jhsk.2017.11.12.4.65",
-      "url": "https://doi.org/10.17210/jhsk.2017.11.12.4.65",
-      "openAccess": false,
-      "type": "journal-article"
     },
     {
       "id": "https://openalex.org/W2611652454",
@@ -2317,22 +2051,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2914113727",
-      "title": "Session details: Evaluating Crowdsourcing",
-      "year": 2015,
-      "venue": "Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems",
-      "authors": [
-        "Bongwon Suh"
-      ],
-      "doi": "https://doi.org/10.1145/3251708",
-      "url": "https://doi.org/10.1145/3251708",
-      "openAccess": false,
-      "type": "proceedings-article",
-      "areas": [
-        "accessibility"
-      ]
-    },
-    {
       "id": "https://openalex.org/W1970011084",
       "title": "Vi-Bros",
       "year": 2015,
@@ -2345,22 +2063,6 @@
       ],
       "doi": "https://doi.org/10.1145/2702613.2732811",
       "url": "https://doi.org/10.1145/2702613.2732811",
-      "openAccess": false,
-      "type": "proceedings-article"
-    },
-    {
-      "id": "https://openalex.org/W1986634454",
-      "title": "Design of a Smart TV Logging System Using Beacons and Smartphones",
-      "year": 2015,
-      "venue": "Proceedings of the 33rd Annual ACM Conference Extended Abstracts on Human Factors in Computing Systems",
-      "authors": [
-        "Jehwan Seo",
-        "Daesik Kim",
-        "Bongwon Suh",
-        "Joongseek Lee"
-      ],
-      "doi": "https://doi.org/10.1145/2702613.2732858",
-      "url": "https://doi.org/10.1145/2702613.2732858",
       "openAccess": false,
       "type": "proceedings-article"
     },
@@ -2604,36 +2306,6 @@
       "type": "proceedings-article"
     },
     {
-      "id": "https://openalex.org/W2017310632",
-      "title": "#nowplaying the future billboard",
-      "year": 2014,
-      "venue": "Proceedings of the first international workshop on Social media retrieval and analysis",
-      "authors": [
-        "Yekyung Kim",
-        "Bongwon Suh",
-        "Kyogu Lee"
-      ],
-      "doi": "https://doi.org/10.1145/2632188.2632206",
-      "url": "https://doi.org/10.1145/2632188.2632206",
-      "openAccess": false,
-      "type": "proceedings-article"
-    },
-    {
-      "id": "https://openalex.org/W1993063877",
-      "title": "Use octopus launcher like your hands",
-      "year": 2014,
-      "venue": "CHI '14 Extended Abstracts on Human Factors in Computing Systems",
-      "authors": [
-        "Hyunjin Ahn",
-        "Yoojung Kim",
-        "Bongwon Suh"
-      ],
-      "doi": "https://doi.org/10.1145/2559206.2581342",
-      "url": "https://doi.org/10.1145/2559206.2581342",
-      "openAccess": false,
-      "type": "proceedings-article"
-    },
-    {
       "id": "https://openalex.org/W2004786236",
       "title": "Now here or nowhere",
       "year": 2014,
@@ -2677,26 +2349,6 @@
       "url": "https://doi.org/10.1080/15659801.2013.815435",
       "openAccess": false,
       "type": "journal-article"
-    },
-    {
-      "id": "https://openalex.org/W2163631771",
-      "title": "Photo Quiz: Skin Rash and Extremity Swelling in an Adolescent",
-      "year": 2011,
-      "venue": "Journal of Clinical Microbiology",
-      "authors": [
-        "J. M. Gould",
-        "S. Lvovich",
-        "J P de Chadarévian",
-        "Bongwon Suh",
-        "Paul Bourbeau"
-      ],
-      "doi": "https://doi.org/10.1128/jcm.05722-11",
-      "url": "https://doi.org/10.1128/jcm.05722-11",
-      "openAccess": true,
-      "type": "journal-article",
-      "areas": [
-        "healthcare"
-      ]
     },
     {
       "id": "https://openalex.org/W2548105042",

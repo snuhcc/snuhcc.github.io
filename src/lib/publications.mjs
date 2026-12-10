@@ -1,8 +1,7 @@
 // Shared publication helpers.
 //
-// Used by both the OpenAlex sync script (scripts/fetch-publications.mjs) and
-// the app (src/lib/publications.ts) so that dedup / lab-member matching rules
-// stay identical between the crawler and what is rendered.
+// Used by the helper scripts in scripts/ and the app (src/lib/publications.ts)
+// so that dedup / slug rules stay identical between them.
 
 /**
  * @typedef {Object} PublicationLike
